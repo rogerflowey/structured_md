@@ -1,0 +1,8 @@
+[project]
+name = "structured-markdown"
+version = "0.1.0"
+description = "Light-weight library for machine-managed Markdown sections."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
